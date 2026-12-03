@@ -1,5 +1,12 @@
 # Mount runbook: the mount on circle, the ride on square
 
+**This guide selects upstream `skate_mount_corrected_v1`.** For the separate
+residual-v2 mount and its optional guarded workflow, use the
+[caster controller runbook](caster_mount/CONTROLLER_RUNBOOK.md). These are
+different policies with separate evaluation results. The triangle split hold
+described below requires robot-specific configuration; in stock configuration
+triangle is a walker. Hardware mounting remains unqualified.
+
 The mount is a trick (motion tracking) policy for task
 `Mjlab-Tracking-SkateMount-Residual-Caster1-Pupper-v3`, trick name
 `skate_mount`. It plays a fixed 15 s motion (751 frames at 50 Hz) from a stand

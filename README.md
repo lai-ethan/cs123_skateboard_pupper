@@ -7,6 +7,7 @@
 > clips, the gamepad map, install (`uv sync`, or `pip install -r
 > requirements.txt`) and reproduction; the full write-up is
 > [`skateboard/TECHNICAL_APPENDIX.md`](skateboard/TECHNICAL_APPENDIX.md).
+> **Caster mount → v19 ride:** [quick launch and controller buttons](skateboard/caster_mount/START_HERE.md).
 > Everything below is the course repo's own README.
 
 This is a fork of [mjlab](https://github.com/mujocolab/mjlab) that adds the
